@@ -429,6 +429,7 @@ APIs and runtimes for AI models, especially LLMs, enable powerful text generatio
 - [Requesty](https://requesty.ai) - LLM gateway and router with one OpenAI-compatible API across 400+ models
 - [Respan Span](https://www.respan.ai/models/span-02) - Open-weight decision model: typed answers with a full probability distribution over JSON, text and images
 - [Roder](https://roder.ai) - EU-hosted AI gateway that checks prompts, responses and MCP tool calls against policy, with DLP and team budgets
+- [Routara](https://routara.ai) - Hosted OpenAI-compatible model API with same-model provider failover and optional cross-model fallbacks
 - [Runcrate](https://www.runcrate.ai) - On-demand GPUs and inference for AI teams, and for the agents they run
 - [Runpod](https://www.runpod.io/) - GPU cloud with per-second Pods, serverless endpoints and multi-node clusters in 31 regions
 - [Runware](https://runware.ai/) - Unified API for image, video, audio and 3D generation running on custom inference hardware
